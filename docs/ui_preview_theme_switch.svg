@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1200">
+  <!-- 背景 -->
+  <rect width="1400" height="1200" fill="#F8FAFC"/>
+  
+  <!-- 标题 -->
+  <text x="700" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0F172A" text-anchor="middle">🎨 店效通 - 主题切换功能演示</text>
+  <text x="700" y="75" font-family="Arial, sans-serif" font-size="14" fill="#64748B" text-anchor="middle">点击顶部导航栏的月亮/太阳图标即可切换浅色/深色模式</text>
+  
+  <!-- ==================== 上半部分：浅色模式 ==================== -->
+  <text x="350" y="120" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A" text-anchor="middle">☀️ 浅色模式（Light Mode）</text>
+  
+  <!-- 浅色模式导航栏 -->
+  <rect x="50" y="140" width="600" height="64" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" rx="8"/>
+  
+  <!-- 浅色Logo -->
+  <rect x="70" y="152" width="28" height="28" rx="7" fill="#2563EB"/>
+  <text x="108" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F172A">店效通</text>
+  
+  <!-- 浅色店铺选择器 -->
+  <rect x="200" y="150" width="180" height="36" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="215" y="173" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB">🏪 全部店铺</text>
+  
+  <!-- 浅色主题切换按钮（高亮显示） -->
+  <rect x="520" y="148" width="100" height="38" rx="19" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="530" y="172" font-size="18">🌙</text>
+  <text x="555" y="173" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#F59E0B">深色模式</text>
+  
+  <!-- 提示箭头 -->
+  <polygon points="570,195 580,195 575,205" fill="#F59E0B"/>
+  <text x="570" y="225" font-family="Arial, sans-serif" font-size="11" fill="#F59E0B" text-anchor="middle">点击这里切换</text>
+  
+  <!-- 浅色内容卡片示例 -->
+  <rect x="50" y="250" width="280" height="120" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="70" y="270" width="40" height="40" rx="10" fill="#EFF6FF"/>
+  <text x="80" y="296" font-size="20">💰</text>
+  <text x="70" y="328" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总销售额</text>
+  <text x="70" y="352" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥131,590</text>
+  
+  <rect x="370" y="250" width="280" height="120" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="390" y="270" width="40" height="40" rx="10" fill="#F0FDF4"/>
+  <text x="400" y="296" font-size="20">💵</text>
+  <text x="390" y="328" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总利润</text>
+  <text x="390" y="352" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥31,020</text>
+  
+  <!-- ==================== 中间：切换动画 ==================== -->
+  <rect x="50" y="410" width="1300" height="180" rx="16" fill="url(#gradientBg)" stroke="#2563EB" stroke-width="2"/>
+  
+  <!-- 渐变定义 -->
+  <defs>
+    <linearGradient id="gradientBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#F59E0B;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#1E293B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 切换动画示意 -->
+  <text x="700" y="460" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#0F172A" text-anchor="middle">✨ 切换过程（0.3秒平滑过渡）</text>
+  
+  <!-- 动画步骤 -->
+  <circle cx="200" cy="530" r="40" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="200" y="525" font-size="24" text-anchor="middle">☀️</text>
+  <text x="200" y="550" font-family="Arial, sans-serif" font-size="11" fill="#64748B" text-anchor="middle">浅色模式</text>
+  
+  <text x="350" y="535" font-size="30" fill="#2563EB" text-anchor="middle">→</text>
+  
+  <circle cx="500" cy="530" r="40" fill="#F59E0B" stroke="#F59E0B" stroke-width="3"/>
+  <text x="500" y="535" font-size="28" text-anchor="middle" fill="white">🔄</text>
+  <text x="500" y="560" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#F59E0B" text-anchor="middle">切换中...</text>
+  
+  <text x="650" y="535" font-size="30" fill="#2563EB" text-anchor="middle">→</text>
+  
+  <circle cx="800" cy="530" r="40" fill="#1E293B" stroke="#3B82F6" stroke-width="2"/>
+  <text x="800" y="525" font-size="24" text-anchor="middle">🌙</text>
+  <text x="800" y="550" font-family="Arial, sans-serif" font-size="11" fill="#94A3B8" text-anchor="middle">深色模式</text>
+  
+  <!-- 特性说明 -->
+  <rect x="1000" y="480" width="320" height="90" rx="8" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1020" y="505" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">✅ 特性</text>
+  <text x="1020" y="525" font-family="Arial, sans-serif" font-size="12" fill="#64748B">• 平滑过渡动画（300ms）</text>
+  <text x="1020" y="545" font-family="Arial, sans-serif" font-size="12" fill="#64748B">• 自动保存用户选择</text>
+  <text x="1020" y="565" font-family="Arial, sans-serif" font-size="12" fill="#64748B">• 所有页面即时生效</text>
+  
+  <!-- ==================== 下半部分：深色模式 ==================== -->
+  <text x="1050" y="120" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#F8FAFC" text-anchor="middle">🌙 深色模式（Dark Mode）</text>
+  
+  <!-- 深色模式导航栏 -->
+  <rect x="750" y="140" width="600" height="64" fill="#1E293B" stroke="#334155" stroke-width="1" rx="8"/>
+  
+  <!-- 深色Logo -->
+  <rect x="770" y="152" width="28" height="28" rx="7" fill="#3B82F6"/>
+  <text x="808" y="172" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#F8FAFC">店效通</text>
+  
+  <!-- 深色店铺选择器 -->
+  <rect x="900" y="150" width="180" height="36" rx="8" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="915" y="173" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B82F6">🏪 全部店铺</text>
+  
+  <!-- 深色主题切换按钮（高亮显示） -->
+  <rect x="1220" y="148" width="100" height="38" rx="19" fill="#1E3A8A" stroke="#60A5FA" stroke-width="2"/>
+  <text x="1230" y="172" font-size="18">☀️</text>
+  <text x="1255" y="173" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#60A5FA">浅色模式</text>
+  
+  <!-- 提示箭头 -->
+  <polygon points="1270,195 1280,195 1275,205" fill="#60A5FA"/>
+  <text x="1270" y="225" font-family="Arial, sans-serif" font-size="11" fill="#60A5FA" text-anchor="middle">点击这里切换</text>
+  
+  <!-- 深色内容卡片示例 -->
+  <rect x="750" y="250" width="280" height="120" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <rect x="770" y="270" width="40" height="40" rx="10" fill="#1E3A8A"/>
+  <text x="780" y="296" font-size="20">💰</text>
+  <text x="770" y="328" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">总销售额</text>
+  <text x="770" y="352" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥131,590</text>
+  
+  <rect x="1070" y="250" width="280" height="120" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <rect x="1090" y="270" width="40" height="40" rx="10" fill="#064E3B"/>
+  <text x="1100" y="296" font-size="20">💵</text>
+  <text x="1090" y="328" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">总利润</text>
+  <text x="1090" y="352" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥31,020</text>
+  
+  <!-- ==================== 底部：快捷键和设置 ==================== -->
+  <rect x="50" y="630" width="600" height="200" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="660" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">⌨️ 快捷键操作</text>
+  
+  <rect x="70" y="680" width="560" height="50" rx="8" fill="#F1F5F9"/>
+  <rect x="90" y="690" width="80" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="130" y="710" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Ctrl</text>
+  
+  <text x="180" y="710" font-size="16" fill="#64748B">+</text>
+  
+  <rect x="200" y="690" width="80" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="240" y="710" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">Shift</text>
+  
+  <text x="290" y="710" font-size="16" fill="#64748B">+</text>
+  
+  <rect x="310" y="690" width="80" height="30" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="350" y="710" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">D</text>
+  
+  <text x="420" y="710" font-family="Arial, sans-serif" font-size="14" fill="#0F172A">= 切换主题模式</text>
+  
+  <text x="70" y="760" font-family="Arial, sans-serif" font-size="13" fill="#64748B">💡 提示：在任何页面都可以使用快捷键快速切换</text>
+  <text x="70" y="785" font-family="Arial, sans-serif" font-size="13" fill="#64748B">💡 优势：无需鼠标，提高操作效率</text>
+  
+  <!-- 设置页面 -->
+  <rect x="750" y="630" width="600" height="200" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="770" y="660" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">⚙️ 设置页面选项</text>
+  
+  <!-- 设置项1 -->
+  <rect x="770" y="680" width="560" height="60" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="790" y="705" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">主题模式</text>
+  <text x="790" y="725" font-family="Arial, sans-serif" font-size="12" fill="#64748B">选择应用的外观主题</text>
+  
+  <!-- 下拉选择框 -->
+  <rect x="1150" y="688" width="160" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="1170" y="715" font-family="Arial, sans-serif" font-size="13" fill="#2563EB">🌙 深色模式</text>
+  <polygon points="1290,705 1300,705 1295,715" fill="#2563EB"/>
+  
+  <!-- 设置项2 -->
+  <rect x="770" y="755" width="560" height="60" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="790" y="780" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">跟随系统</text>
+  <text x="790" y="800" font-family="Arial, sans-serif" font-size="12" fill="#64748B">自动跟随操作系统主题</text>
+  
+  <!-- 开关 -->
+  <rect x="1270" y="775" width="50" height="26" rx="13" fill="#E2E8F0"/>
+  <circle cx="1283" cy="788" r="11" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  
+  <!-- ==================== 配色对比表 ==================== -->
+  <rect x="50" y="870" width="1300" height="310" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="70" y="900" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F172A">🎨 主题配色对比表</text>
+  
+  <!-- 表头 -->
+  <rect x="70" y="915" width="1260" height="35" rx="6" fill="#F1F5F9"/>
+  <text x="90" y="938" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">UI元素</text>
+  <text x="400" y="938" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">浅色模式</text>
+  <text x="700" y="938" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">深色模式</text>
+  <text x="1000" y="938" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A">用途</text>
+  
+  <!-- 行1 -->
+  <rect x="70" y="955" width="1260" height="35" fill="#F8FAFC"/>
+  <text x="90" y="977" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">页面背景</text>
+  <rect x="400" y="963" width="100" height="20" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="420" y="977" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">#F8FAFC</text>
+  <rect x="700" y="963" width="100" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="720" y="977" font-family="Arial, sans-serif" font-size="11" fill="#F8FAFC">#0F172A</text>
+  <text x="1000" y="977" font-family="Arial, sans-serif" font-size="12" fill="#64748B">页面底色</text>
+  
+  <!-- 行2 -->
+  <rect x="70" y="995" width="1260" height="35" fill="white"/>
+  <text x="90" y="1017" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">卡片背景</text>
+  <rect x="400" y="1003" width="100" height="20" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="420" y="1017" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">#FFFFFF</text>
+  <rect x="700" y="1003" width="100" height="20" rx="4" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <text x="720" y="1017" font-family="Arial, sans-serif" font-size="11" fill="#F8FAFC">#1E293B</text>
+  <text x="1000" y="1017" font-family="Arial, sans-serif" font-size="12" fill="#64748B">数据卡片</text>
+  
+  <!-- 行3 -->
+  <rect x="70" y="1035" width="1260" height="35" fill="#F8FAFC"/>
+  <text x="90" y="1057" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">主色调</text>
+  <rect x="400" y="1043" width="100" height="20" rx="4" fill="#2563EB"/>
+  <text x="420" y="1057" font-family="Arial, sans-serif" font-size="11" fill="white">#2563EB</text>
+  <rect x="700" y="1043" width="100" height="20" rx="4" fill="#3B82F6"/>
+  <text x="720" y="1057" font-family="Arial, sans-serif" font-size="11" fill="white">#3B82F6</text>
+  <text x="1000" y="1057" font-family="Arial, sans-serif" font-size="12" fill="#64748B">品牌色、按钮</text>
+  
+  <!-- 行4 -->
+  <rect x="70" y="1075" width="1260" height="35" fill="white"/>
+  <text x="90" y="1097" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">主要文字</text>
+  <rect x="400" y="1083" width="100" height="20" rx="4" fill="#0F172A"/>
+  <text x="420" y="1097" font-family="Arial, sans-serif" font-size="11" fill="white">#0F172A</text>
+  <rect x="700" y="1083" width="100" height="20" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="720" y="1097" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">#F8FAFC</text>
+  <text x="1000" y="1097" font-family="Arial, sans-serif" font-size="12" fill="#64748B">标题、数据</text>
+  
+  <!-- 行5 -->
+  <rect x="70" y="1115" width="1260" height="35" fill="#F8FAFC"/>
+  <text x="90" y="1137" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">边框/分割线</text>
+  <rect x="400" y="1123" width="100" height="20" rx="4" fill="#E2E8F0"/>
+  <text x="420" y="1137" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">#E2E8F0</text>
+  <rect x="700" y="1123" width="100" height="20" rx="4" fill="#334155"/>
+  <text x="720" y="1137" font-family="Arial, sans-serif" font-size="11" fill="#F8FAFC">#334155</text>
+  <text x="1000" y="1137" font-family="Arial, sans-serif" font-size="12" fill="#64748B">卡片边框</text>
+  
+  <!-- 底部说明 -->
+  <text x="700" y="1180" font-family="Arial, sans-serif" font-size="12" fill="#64748B" text-anchor="middle">💡 状态颜色（成功/警告/错误）在两种模式下保持一致，确保语义清晰</text>
+</svg>

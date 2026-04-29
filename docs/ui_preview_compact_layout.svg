@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900">
+  <!-- 背景 - 紧凑布局 -->
+  <rect width="1400" height="900" fill="#F8FAFC"/>
+  
+  <!-- 顶部导航栏 -->
+  <rect x="0" y="0" width="1400" height="64" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <!-- Logo -->
+  <rect x="20" y="16" width="32" height="32" rx="8" fill="#2563EB"/>
+  <text x="64" y="38" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F172A">店效通</text>
+  
+  <!-- 店铺选择器（紧凑型） -->
+  <rect x="280" y="12" width="320" height="40" rx="20" fill="#F1F5F9" stroke="#2563EB" stroke-width="2"/>
+  <text x="300" y="37" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563EB">🏪 全部店铺</text>
+  
+  <!-- 功能标签页 -->
+  <rect x="640" y="12" width="100" height="40" rx="20" fill="#F1F5F9"/>
+  <text x="655" y="37" font-family="Arial, sans-serif" font-size="13" fill="#64748B">📊 看板</text>
+  
+  <rect x="750" y="12" width="100" height="40" rx="20" fill="#2563EB"/>
+  <text x="765" y="37" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white">📈 汇总</text>
+  
+  <rect x="860" y="12" width="100" height="40" rx="20" fill="#F1F5F9"/>
+  <text x="875" y="37" font-family="Arial, sans-serif" font-size="13" fill="#64748B">🏭 供应商</text>
+  
+  <!-- 操作按钮 -->
+  <rect x="1000" y="12" width="90" height="40" rx="20" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1015" y="37" font-family="Arial, sans-serif" font-size="12" fill="#2563EB">🔄 刷新</text>
+  
+  <rect x="1100" y="12" width="90" height="40" rx="20" fill="#2563EB"/>
+  <text x="1115" y="37" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">📊 导出</text>
+  
+  <!-- 时间选择器 -->
+  <rect x="1210" y="12" width="160" height="40" rx="20" fill="#F1F5F9"/>
+  <text x="1230" y="37" font-family="Arial, sans-serif" font-size="12" fill="#0F172A">📅 近7天</text>
+  
+  <!-- 左侧边栏（紧凑型） -->
+  <rect x="0" y="64" width="200" height="836" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <!-- 店铺快捷列表 -->
+  <rect x="10" y="74" width="180" height="28" rx="6" fill="#ECFDF5"/>
+  <text x="20" y="93" font-family="Arial, sans-serif" font-size="11" fill="#10B981">🏆 旗舰店A ¥52k</text>
+  
+  <rect x="10" y="106" width="180" height="28" rx="6" fill="transparent"/>
+  <text x="20" y="125" font-family="Arial, sans-serif" font-size="11" fill="#64748B">🥈 专营店B ¥38k</text>
+  
+  <rect x="10" y="138" width="180" height="28" rx="6" fill="transparent"/>
+  <text x="20" y="157" font-family="Arial, sans-serif" font-size="11" fill="#64748B">🥉 专营店C ¥25k</text>
+  
+  <!-- 主内容区 -->
+  <!-- 第一行：4个小卡片 -->
+  <rect x="220" y="84" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="250" cy="114" r="20" fill="#DBEAFE"/>
+  <text x="242" y="120" font-size="16">💰</text>
+  <text x="280" y="105" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总销售额</text>
+  <text x="280" y="128" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥131,590</text>
+  <text x="280" y="145" font-family="Arial, sans-serif" font-size="11" fill="#10B981">↑ 15.2%</text>
+  
+  <rect x="520" y="84" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="550" cy="114" r="20" fill="#D1FAE5"/>
+  <text x="542" y="120" font-size="16">💵</text>
+  <text x="580" y="105" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总利润</text>
+  <text x="580" y="128" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">¥31,020</text>
+  <text x="580" y="145" font-family="Arial, sans-serif" font-size="11" fill="#10B981">↑ 12.8%</text>
+  
+  <rect x="820" y="84" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="850" cy="114" r="20" fill="#FEF3C7"/>
+  <text x="842" y="120" font-size="16">📊</text>
+  <text x="880" y="105" font-family="Arial, sans-serif" font-size="12" fill="#64748B">利润率</text>
+  <text x="880" y="128" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F59E0B">23.6%</text>
+  <text x="880" y="145" font-family="Arial, sans-serif" font-size="11" fill="#10B981">↑ 1.5%</text>
+  
+  <rect x="1120" y="84" width="260" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="1150" cy="114" r="20" fill="#FEE2E2"/>
+  <text x="1142" y="120" font-size="16">💸</text>
+  <text x="1180" y="105" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总成本</text>
+  <text x="1180" y="128" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#EF4444">¥100,570</text>
+  <text x="1180" y="145" font-family="Arial, sans-serif" font-size="11" fill="#EF4444">↑ 16.3%</text>
+  
+  <!-- 第二行：订单指标 -->
+  <rect x="220" y="194" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="250" cy="224" r="20" fill="#DBEAFE"/>
+  <text x="242" y="230" font-size="16">📦</text>
+  <text x="280" y="215" font-family="Arial, sans-serif" font-size="12" fill="#64748B">总订单</text>
+  <text x="280" y="238" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2563EB">3,238</text>
+  <text x="280" y="255" font-family="Arial, sans-serif" font-size="11" fill="#10B981">↑ 10.5%</text>
+  
+  <rect x="520" y="194" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="550" cy="224" r="20" fill="#D1FAE5"/>
+  <text x="542" y="230" font-size="16">✅</text>
+  <text x="580" y="215" font-family="Arial, sans-serif" font-size="12" fill="#64748B">已完成</text>
+  <text x="580" y="238" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#10B981">2,456</text>
+  <text x="580" y="255" font-family="Arial, sans-serif" font-size="11" fill="#64748B">75.8%</text>
+  
+  <rect x="820" y="194" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="850" cy="224" r="20" fill="#FEF3C7"/>
+  <text x="842" y="230" font-size="16">🚚</text>
+  <text x="880" y="215" font-family="Arial, sans-serif" font-size="12" fill="#64748B">待发货</text>
+  <text x="880" y="238" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F59E0B">623</text>
+  <text x="880" y="255" font-family="Arial, sans-serif" font-size="11" fill="#64748B">19.2%</text>
+  
+  <rect x="1120" y="194" width="260" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="1150" cy="224" r="20" fill="#FEE2E2"/>
+  <text x="1142" y="230" font-size="16">⚠️</text>
+  <text x="1180" y="215" font-family="Arial, sans-serif" font-size="12" fill="#64748B">异常订单</text>
+  <text x="1180" y="238" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#EF4444">159</text>
+  <text x="1180" y="255" font-family="Arial, sans-serif" font-size="11" fill="#EF4444">4.9%</text>
+  
+  <!-- 第三行：退货指标 -->
+  <rect x="220" y="304" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="250" cy="334" r="20" fill="#FEE2E2"/>
+  <text x="242" y="340" font-size="16">🔄</text>
+  <text x="280" y="325" font-family="Arial, sans-serif" font-size="12" fill="#64748B">退货数</text>
+  <text x="280" y="348" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#EF4444">287</text>
+  <text x="280" y="365" font-family="Arial, sans-serif" font-size="11" fill="#EF4444">↑ 8.3%</text>
+  
+  <rect x="520" y="304" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="550" cy="334" r="20" fill="#FEE2E2"/>
+  <text x="542" y="340" font-size="16">💸</text>
+  <text x="580" y="325" font-family="Arial, sans-serif" font-size="12" fill="#64748B">退货金额</text>
+  <text x="580" y="348" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#EF4444">¥18,450</text>
+  <text x="580" y="365" font-family="Arial, sans-serif" font-size="11" fill="#64748B">14.0%</text>
+  
+  <rect x="820" y="304" width="280" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="850" cy="334" r="20" fill="#FEF3C7"/>
+  <text x="842" y="340" font-size="16">📊</text>
+  <text x="880" y="325" font-family="Arial, sans-serif" font-size="12" fill="#64748B">退货率</text>
+  <text x="880" y="348" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#F59E0B">8.9%</text>
+  <text x="880" y="365" font-family="Arial, sans-serif" font-size="11" fill="#10B981">↓ 0.5%</text>
+  
+  <rect x="1120" y="304" width="260" height="100" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <circle cx="1150" cy="334" r="20" fill="#DBEAFE"/>
+  <text x="1142" y="340" font-size="16">⏳</text>
+  <text x="1180" y="325" font-family="Arial, sans-serif" font-size="12" fill="#64748B">待处理退款</text>
+  <text x="1180" y="348" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2563EB">45</text>
+  <text x="1180" y="365" font-family="Arial, sans-serif" font-size="11" fill="#F59E0B">需处理</text>
+  
+  <!-- 图表区域 -->
+  <rect x="220" y="424" width="750" height="220" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="240" y="450" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">📈 销售趋势（近7天）</text>
+  
+  <!-- 折线图 -->
+  <line x1="240" y1="610" x2="950" y2="610" stroke="#E2E8F0" stroke-width="1"/>
+  <polyline points="240,560 340,540 440,570 540,510 640,530 740,480 840,500" 
+            fill="none" stroke="#2563EB" stroke-width="2"/>
+  
+  <circle cx="240" cy="560" r="4" fill="#2563EB"/>
+  <circle cx="340" cy="540" r="4" fill="#2563EB"/>
+  <circle cx="440" cy="570" r="4" fill="#2563EB"/>
+  <circle cx="540" cy="510" r="4" fill="#2563EB"/>
+  <circle cx="640" cy="530" r="4" fill="#2563EB"/>
+  <circle cx="740" cy="480" r="4" fill="#2563EB"/>
+  <circle cx="840" cy="500" r="4" fill="#2563EB"/>
+  
+  <!-- 店铺对比表格 -->
+  <rect x="220" y="664" width="750" height="200" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="240" y="690" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">🏪 店铺明细对比</text>
+  
+  <!-- 表头 -->
+  <rect x="240" y="704" width="710" height="30" rx="6" fill="#F1F5F9"/>
+  <text x="250" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">店铺</text>
+  <text x="400" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">销售额</text>
+  <text x="520" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">利润</text>
+  <text x="640" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">订单数</text>
+  <text x="760" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">退货率</text>
+  <text x="860" y="724" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">状态</text>
+  
+  <!-- 数据行 -->
+  <rect x="240" y="738" width="710" height="28" fill="white"/>
+  <text x="250" y="757" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">🏆 旗舰店A</text>
+  <text x="400" y="757" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥52,380</text>
+  <text x="520" y="757" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥12,500</text>
+  <text x="640" y="757" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">1,280</text>
+  <text x="760" y="757" font-family="Arial, sans-serif" font-size="11" fill="#10B981">7.2%</text>
+  <rect x="860" y="748" width="50" height="18" rx="9" fill="#D1FAE5"/>
+  <text x="868" y="761" font-family="Arial, sans-serif" font-size="10" fill="#10B981">正常</text>
+  
+  <rect x="240" y="770" width="710" height="28" fill="#F8FAFC"/>
+  <text x="250" y="789" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">🥈 专营店B</text>
+  <text x="400" y="789" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥38,450</text>
+  <text x="520" y="789" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥9,200</text>
+  <text x="640" y="789" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">985</text>
+  <text x="760" y="789" font-family="Arial, sans-serif" font-size="11" fill="#10B981">8.5%</text>
+  <rect x="860" y="780" width="50" height="18" rx="9" fill="#D1FAE5"/>
+  <text x="868" y="793" font-family="Arial, sans-serif" font-size="10" fill="#10B981">正常</text>
+  
+  <rect x="240" y="802" width="710" height="28" fill="white"/>
+  <text x="250" y="821" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">🥉 专营店C</text>
+  <text x="400" y="821" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥25,120</text>
+  <text x="520" y="821" font-family="Arial, sans-serif" font-size="11" fill="#10B981">¥5,800</text>
+  <text x="640" y="821" font-family="Arial, sans-serif" font-size="11" fill="#0F172A">652</text>
+  <text x="760" y="821" font-family="Arial, sans-serif" font-size="11" fill="#EF4444">11.2%</text>
+  <rect x="860" y="812" width="50" height="18" rx="9" fill="#FEE2E2"/>
+  <text x="868" y="825" font-family="Arial, sans-serif" font-size="10" fill="#EF4444">预警</text>
+  
+  <!-- 右侧饼图 -->
+  <rect x="990" y="424" width="390" height="220" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1010" y="450" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">🏪 销售占比</text>
+  
+  <circle cx="1185" cy="560" r="50" fill="none" stroke="#10B981" stroke-width="30" stroke-dasharray="90 224"/>
+  <circle cx="1185" cy="560" r="50" fill="none" stroke="#2563EB" stroke-width="30" stroke-dasharray="65 249" stroke-dashoffset="-90"/>
+  <circle cx="1185" cy="560" r="50" fill="none" stroke="#F59E0B" stroke-width="30" stroke-dasharray="45 269" stroke-dashoffset="-155"/>
+  
+  <!-- 预警面板 -->
+  <rect x="990" y="664" width="390" height="200" rx="10" fill="white" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="1010" y="690" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A">⚠️ 预警中心</text>
+  
+  <rect x="1010" y="704" width="350" height="40" rx="8" fill="#FEF3C7"/>
+  <text x="1020" y="729" font-family="Arial, sans-serif" font-size="12" fill="#92400E">⚠️ 专营店C退货率11.2%，超过阈值10%</text>
+  
+  <rect x="1010" y="752" width="350" height="40" rx="8" fill="#FEE2E2"/>
+  <text x="1020" y="777" font-family="Arial, sans-serif" font-size="12" fill="#991B1B">🔴 45笔退款待处理，请及时处理</text>
+  
+  <rect x="1010" y="800" width="350" height="40" rx="8" fill="#FEF3C7"/>
+  <text x="1020" y="825" font-family="Arial, sans-serif" font-size="12" fill="#92400E">⚠️ 供应商"XX工厂"发货延迟3笔</text>
+</svg>
